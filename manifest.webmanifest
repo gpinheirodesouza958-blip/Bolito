@@ -1,0 +1,20 @@
+
+{
+  "id": "/Bolito/",
+  "name": "Bolito",
+  "short_name": "Bolito",
+  "start_url": "/Bolito/",
+  "scope": "/Bolito/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#65DC38",
+  "background_color": "#A6E6FF",
+  "icons": [
+    {
+      "src": "/Bolito/bolito_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
